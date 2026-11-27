@@ -24,6 +24,9 @@ header.fixed:before{content:"";position:absolute;inset:0 0 auto 0;height:4px;bac
 .bg-canvas{background-color:var(--color-canvas)}
 .text-5xl.font-extrabold,.text-4xl.font-extrabold{font-family:"Fraunces",Georgia,serif;font-weight:600}
 .gallery-cap{line-height:1.45}
+img[src*="logos/lbc"],img[src*="logos/aernl"]{object-fit:contain!important;background:#fff;padding:14px}
+img[src*="images/cartes/"]{object-fit:contain!important;background:#fff}
+img[src*="images/scrabble"]{object-position:center}
 /* Logo URN : toujours entier, proportions respectées, zone de protection blanche (charte graphique) */
 div:has(> img[alt="Logo Université de Rouen Normandie"]){width:auto!important;aspect-ratio:auto;padding:8px 12px!important;background:#fff!important}
 img[alt="Logo Université de Rouen Normandie"]{height:100%;width:auto;max-width:none!important;object-fit:contain}
